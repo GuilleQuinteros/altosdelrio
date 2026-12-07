@@ -8,7 +8,7 @@
    (por ejemplo #f2f0e9) para que los logos negros se sigan viendo.
    ============================================================ */
 :root {
-  --bg: #e6cfa7a9;                  /* fondo de la página */
+  --bg: #f2f0e9;                  /* fondo de la página */
   --ink: #20231f;                 /* texto principal */
   --muted: #6b6c63;               /* texto secundario */
   --accent: #3c5219;              /* detalles (verde del paseo) */
@@ -19,5 +19,28 @@
 
 html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--ink); }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 12px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ============================================================
+   ENTRADA DEL PORTAL: una sola secuencia al cargar.
+   1) el logo del paseo se descubre de izquierda a derecha, como una corriente;
+   2) aparece el texto; 3) los locales llegan de a uno, desde el desenfoque.
+   Para cambiar la velocidad, tocar los segundos de cada animación.
+   ============================================================ */
+@keyframes corriente {
+  from { clip-path: inset(0 100% 0 0); opacity: 0; }
+  35%  { opacity: 1; }
+  to   { clip-path: inset(0 0 0 0); opacity: 1; }
+}
+@keyframes enfoque {
+  from { opacity: 0; filter: blur(14px); transform: scale(0.96); }
+  to   { opacity: 1; filter: blur(0); transform: scale(1); }
+}
+.intro-logo { animation: corriente 1.6s cubic-bezier(0.22, 0.61, 0.36, 1) 0.1s backwards; }
+.intro-texto { animation: enfoque 1.2s ease-out 1s backwards; }
+.intro-local { animation: enfoque 1.1s cubic-bezier(0.22, 0.61, 0.36, 1) calc(1.3s + var(--i) * 0.14s) backwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-logo, .intro-texto, .intro-local { animation: none; }
+}
