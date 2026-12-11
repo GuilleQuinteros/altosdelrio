@@ -8,7 +8,7 @@
    (por ejemplo #f2f0e9) para que los logos negros se sigan viendo.
    ============================================================ */
 :root {
-  --bg: #f2f0e9;                  /* fondo de la página */
+  --bg: #ebded2;                  /* fondo de la página */
   --ink: #20231f;                 /* texto principal */
   --muted: #6b6c63;               /* texto secundario */
   --accent: #3c5219;              /* detalles (verde del paseo) */

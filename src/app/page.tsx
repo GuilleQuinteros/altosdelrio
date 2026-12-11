@@ -36,6 +36,16 @@ export default function Portal() {
       >
         PASEO ALTOS DEL RÍO · MENÚS DIGITALES
       </footer>
+
+      {/* Crédito de desarrollo. Para enlazarlo, envolver la imagen en un <a href="..."> */}
+      <div
+        className="intro-texto mt-10 flex flex-col items-center gap-2"
+        style={{ animationDelay: `${1.3 + locales.length * 0.14 + 0.8}s` }}
+      >
+        <span className="text-xs text-muted">Desarrollado por</span>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/logo-neting.png" alt="Net-Ing" className="h-10 w-auto" />
+      </div>
     </main>
   );
 }
