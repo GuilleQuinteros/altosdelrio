@@ -8,11 +8,11 @@
    (por ejemplo #f2f0e9) para que los logos negros se sigan viendo.
    ============================================================ */
 :root {
-  --bg: #ebded2;                  /* fondo de la página */
+  --bg: #FEF9F3;                  /* fondo de la página */
   --ink: #20231f;                 /* texto principal */
   --muted: #6b6c63;               /* texto secundario */
   --accent: #3c5219;              /* detalles (verde del paseo) */
-  --line: rgba(32, 35, 31, 0.12); /* bordes */
+  --line: rgba(32, 35, 31, 0.60); /* bordes */
   --tile-bg: transparent;         /* fondo de cada logo */
   --tile-hover: rgba(255, 255, 255, 0.6);
 }
