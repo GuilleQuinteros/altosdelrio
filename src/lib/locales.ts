@@ -32,5 +32,5 @@ export const locales: Local[] = [
   },
   { id: "sushi-time", name: "Sushi Time", logo: "/images/logo-sushi-time.png", url: "" },
   { id: "rose-co", name: "Rose & Co", logo: "/images/logo-rose-co.png", url: "" },
-  { id: "duomo", name: "Duomo Heladería", logo: "", url: "" }, // falta el logo oficial
+  { id: "duomo", name: "Duomo Heladería", logo: "/images/logo-duomo.png", url: "" }, // falta el logo oficial
 ];
