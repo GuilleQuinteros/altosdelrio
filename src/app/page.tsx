@@ -44,7 +44,19 @@ export default function Portal() {
       >
         <span className="text-xs text-muted">Desarrollado por</span>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/images/logo-neting.png" alt="Net-Ing" className="h-10 w-auto" />
+        <div className="flex items-center gap-3">
+  <img
+    src="/images/logo-neting.png"
+    alt="Net-Ing"
+    className="h-8 w-auto"
+  />
+
+  <img
+    src="/images/flug color.png"
+    alt="Flug Diseño Grafico"
+    className="h-8 w-auto"
+  />
+</div>
       </div>
     </main>
   );
