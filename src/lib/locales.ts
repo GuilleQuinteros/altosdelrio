@@ -23,9 +23,9 @@ export const paseo = {
 };
 
 export const locales: Local[] = [
-  { id: "cerveceria", name: "Cervecería", logo: "/images/logo-cerveceria.png", url: "" },
-  {id: "francesco-street-food",  name: "Francesco Street Food", logo: "/images/logo-francesco-street.png", url: "",},
-  { id: "sushi-time", name: "Sushi Time", logo: "/images/logo-sushi-time.png", url: "" },
-  { id: "rose-co", name: "Rose & Co", logo: "/images/logo-rose-co.png", url: "" },
+  { id: "cerveceria", name: "Cervecería", logo: "/images/logo-cerveceria.png", url: "https://menu-digital.microfront.prod.maxirest.com/?t=eyJjIjoiNTM1ODQiLCJtYSI6IjUzNTg0IiwibG8iOiIyIiwidiI6IjEifQ" },
+  {id: "francesco-street-food",  name: "Francesco Street Food", logo: "/images/logo-francesco-street.png", url: ""},
+  { id: "sushi-time", name: "Sushi Time", logo: "/images/logo-sushi-time.png", url: "https://menu.fu.do/sushitime2/qr-menu" },
+  { id: "rose-co", name: "Rose & Co", logo: "/images/logo-rose-co.png", url: "https://menu.fu.do/rose&co/qr-menu" },
   //{ id: "duomo", name: "Duomo Heladería", logo: "/images/logo-duomo.png", url: "" }, // falta el logo oficial
 ];
